@@ -1,0 +1,23 @@
+# Redrob Candidate Ranking System — Dependencies
+# All pinned for reproducibility
+# CPU-only execution: no GPU dependencies
+
+# Core ML & embedding
+sentence-transformers==3.3.1
+numpy>=1.26.4
+scipy>=1.13.1
+
+# Data processing
+# orjson==3.10.7       # Fast JSON (JSONL reading) - Fails on py3.14 without Rust
+
+# API layer (optional)
+# fastapi==0.115.5
+# uvicorn==0.32.1
+# pydantic==2.10.3
+
+# Testing
+pytest==8.3.4
+pytest-cov==6.0.0
+
+# Utilities
+tqdm==4.67.1

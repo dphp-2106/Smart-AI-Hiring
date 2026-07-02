@@ -1,0 +1,54 @@
+team_name: "redrob-ai-challenger"
+
+primary_contact:
+  name: "Team Lead"
+  email: "contact@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Team Member"
+    email: "member@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/YOUR_USERNAME/redrob-candidate-ranker"
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission/submission.csv"
+
+compute:
+  platform: "Windows 11 / Python 3.11"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude (Antigravity)"
+
+ai_usage_summary: |
+  Used Claude Antigravity for architecture design, code review, and
+  implementation assistance. All data understanding, scoring formula design,
+  and adversarial defense logic were engineered by the team with AI as a tool.
+  No candidate data was fed to any external LLM API.
+
+methodology_summary: |
+  Multi-signal weighted scoring system combining 7 feature components:
+  title relevance (25%), core AI skill match (20%), experience quality (15%),
+  semantic text similarity using all-MiniLM-L6-v2 (15%), behavioral signals
+  from Redrob platform (15%), education quality (5%), and location fit (5%).
+  Adversarial defense via honeypot detection (expert+0months, career timeline
+  impossibilities), keyword-stuffer penalties (non-AI titles with mass AI skills),
+  and consulting-background discounts (per JD explicit guidance).
+  Runtime: ~3-4 min for 100K candidates on CPU with 16GB RAM.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
